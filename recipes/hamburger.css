@@ -1,0 +1,48 @@
+* {
+    background-color: rgb(190, 190, 188);
+    box-sizing: border-box;
+}
+
+
+h1 {
+    color: rgb(138, 120, 19);
+    text-align: center;
+    padding: 10px;
+    font-size: 50px;
+    margin: 4px;
+}
+
+.tab {
+    display: block;
+    padding: 5px;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imaget {
+    justify-content: center;
+    text-align: center;
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+.listingy, .listingt {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(243, 223, 46);
+}
+
+#kkkk, #kkk{
+    background-color: rgb(243, 223, 46);
+    text-align: center;
+    font-size: 40px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+ul, ol, li {
+    background-color: rgb(243, 223, 46);
+
+}
